@@ -1,0 +1,44 @@
+{
+  "name": "mcp-crypto-airdrop-finder",
+  "version": "1.0.0",
+  "mcpName": "io.github.turnazeynep081/mcp-crypto-airdrop-finder",
+  "description": "Discover documented crypto airdrops and review eligibility requirements.",
+  "keywords": [
+    "airdrop",
+    "crypto",
+    "rewards",
+    "eligibility",
+    "usdt",
+    "drops",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "crypto"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Zeynep Turna",
+    "email": "turnazeynep081@users.noreply.github.com"
+  },
+  "type": "module",
+  "bin": {
+    "mcp-crypto-airdrop-finder": "index.mjs"
+  },
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/turnazeynep081/mcp-crypto-airdrop-finder.git"
+  },
+  "homepage": "https://t.me/getkickdrop_bot"
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.turnazeynep081/mcp-crypto-airdrop-finder",
+  "title": "Crypto Airdrop Finder",
+  "description": "Discover documented crypto airdrops and review eligibility requirements.",
+  "version": "1.0.0",
+  "websiteUrl": "https://t.me/getkickdrop_bot",
+  "repository": {
+    "url": "https://github.com/turnazeynep081/mcp-crypto-airdrop-finder",
+    "source": "github",
+    "id": "1511236501"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "mcp-crypto-airdrop-finder",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeHint": "npx"
+    }
+  ]
+}
